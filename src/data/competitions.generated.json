@@ -1,72 +1,6 @@
 {
-  "updatedAt": "2026-12-08T02:03:22.681Z",
+  "updatedAt": "2026-12-08T18:31:54.081Z",
   "contests": [
-    {
-      "id": "codeforces-2291",
-      "title": "ICPC 2026 Online Challenge 2 powered by Huawei",
-      "summary": "IOI 형식의 온라인 알고리즘 대회로, 별도 사전 신청 없이 시작 시각부터 참가할 수 있습니다.",
-      "type": "ps",
-      "organizer": "Codeforces",
-      "eligibilities": [
-        "anyone"
-      ],
-      "eligibilityNote": "Codeforces 계정이 있는 누구나",
-      "mode": "online",
-      "applicationDeadline": "2026-12-08T11:00:00.000Z",
-      "deadlineKind": "start",
-      "eventStart": "2026-12-08T11:00:00.000Z",
-      "eventEnd": "2026-12-22T11:00:00.000Z",
-      "location": "온라인",
-      "teamSize": "개인",
-      "languages": [
-        "C++",
-        "Java",
-        "Python",
-        "Kotlin"
-      ],
-      "tags": [
-        "PS",
-        "알고리즘",
-        "IOI"
-      ],
-      "url": "https://codeforces.com/contest/2291",
-      "sourceName": "Codeforces 공식 API",
-      "sourceType": "official-api",
-      "lastVerifiedAt": "2026-11-21T19:18:35.804Z"
-    },
-    {
-      "id": "codeforces-2282",
-      "title": "Kotlin Heroes: Episode 15",
-      "summary": "ICPC 형식의 온라인 알고리즘 대회로, 별도 사전 신청 없이 시작 시각부터 참가할 수 있습니다.",
-      "type": "ps",
-      "organizer": "Codeforces",
-      "eligibilities": [
-        "anyone"
-      ],
-      "eligibilityNote": "Codeforces 계정이 있는 누구나",
-      "mode": "online",
-      "applicationDeadline": "2026-12-08T14:35:00.000Z",
-      "deadlineKind": "start",
-      "eventStart": "2026-12-08T14:35:00.000Z",
-      "eventEnd": "2026-12-08T17:05:00.000Z",
-      "location": "온라인",
-      "teamSize": "개인",
-      "languages": [
-        "C++",
-        "Java",
-        "Python",
-        "Kotlin"
-      ],
-      "tags": [
-        "PS",
-        "알고리즘",
-        "ICPC"
-      ],
-      "url": "https://codeforces.com/contest/2282",
-      "sourceName": "Codeforces 공식 API",
-      "sourceType": "official-api",
-      "lastVerifiedAt": "2026-11-01T06:10:06.489Z"
-    },
     {
       "id": "codechef-start268",
       "title": "Starters 268",
@@ -1013,7 +947,7 @@
       "name": "DACON",
       "kind": "automatic",
       "state": "error",
-      "lastCheckedAt": "2026-12-08T02:03:22.681Z",
+      "lastCheckedAt": "2026-12-08T18:31:54.081Z",
       "publishedCount": 0
     },
     {
@@ -1021,15 +955,15 @@
       "name": "Codeforces",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:22.681Z",
-      "publishedCount": 6
+      "lastCheckedAt": "2026-12-08T18:31:54.081Z",
+      "publishedCount": 4
     },
     {
       "id": "atcoder",
       "name": "AtCoder",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:22.681Z",
+      "lastCheckedAt": "2026-12-08T18:31:54.081Z",
       "publishedCount": 8
     },
     {
@@ -1037,7 +971,7 @@
       "name": "CodeChef",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:22.681Z",
+      "lastCheckedAt": "2026-12-08T18:31:54.081Z",
       "publishedCount": 5
     },
     {
@@ -1045,7 +979,7 @@
       "name": "Devpost",
       "kind": "automatic",
       "state": "error",
-      "lastCheckedAt": "2026-12-08T02:03:22.681Z",
+      "lastCheckedAt": "2026-12-08T18:31:54.081Z",
       "publishedCount": 0
     },
     {
@@ -1053,7 +987,7 @@
       "name": "CTFtime",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:22.681Z",
+      "lastCheckedAt": "2026-12-08T18:31:54.081Z",
       "publishedCount": 16
     },
     {
@@ -1061,7 +995,7 @@
       "name": "한국정보올림피아드",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:22.681Z",
+      "lastCheckedAt": "2026-12-08T18:31:54.081Z",
       "publishedCount": 0
     },
     {
@@ -1069,7 +1003,7 @@
       "name": "한국정보기술진흥원 청소년 IT경시대회",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:22.681Z",
+      "lastCheckedAt": "2026-12-08T18:31:54.081Z",
       "publishedCount": 0
     },
     {
@@ -1077,7 +1011,7 @@
       "name": "국민대학교 알고리즘대회",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:22.681Z",
+      "lastCheckedAt": "2026-12-08T18:31:54.081Z",
       "publishedCount": 0
     },
     {
@@ -1085,7 +1019,7 @@
       "name": "UCPC",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:22.681Z",
+      "lastCheckedAt": "2026-12-08T18:31:54.081Z",
       "publishedCount": 0
     },
     {
@@ -1093,7 +1027,7 @@
       "name": "itch.io",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:22.681Z",
+      "lastCheckedAt": "2026-12-08T18:31:54.081Z",
       "publishedCount": 0
     },
     {
@@ -1109,7 +1043,7 @@
       "name": "Samsung Collegiate Programming Challenge",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:20.680Z",
+      "lastCheckedAt": "2026-12-08T18:31:52.059Z",
       "publishedCount": 0
     },
     {
@@ -1117,7 +1051,7 @@
       "name": "ICPC Korea",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:20.680Z",
+      "lastCheckedAt": "2026-12-08T18:31:52.059Z",
       "publishedCount": 0
     },
     {
@@ -1125,7 +1059,7 @@
       "name": "이화여자대학교 전국 여고생 프로그래밍 경진대회",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:20.680Z",
+      "lastCheckedAt": "2026-12-08T18:31:52.059Z",
       "publishedCount": 0
     },
     {
@@ -1141,7 +1075,7 @@
       "name": "Baekjoon 공식 대회 목록",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:20.680Z",
+      "lastCheckedAt": "2026-12-08T18:31:52.059Z",
       "publishedCount": 0
     },
     {
@@ -1149,7 +1083,7 @@
       "name": "AWS × Codetree Programming Contest",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:20.680Z",
+      "lastCheckedAt": "2026-12-08T18:31:52.059Z",
       "publishedCount": 0
     },
     {
@@ -1157,7 +1091,7 @@
       "name": "KAIST RUN 알고리즘 대회",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:20.680Z",
+      "lastCheckedAt": "2026-12-08T18:31:52.059Z",
       "publishedCount": 0
     },
     {
@@ -1165,7 +1099,7 @@
       "name": "ICPC Sinchon Camp Contest",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:20.680Z",
+      "lastCheckedAt": "2026-12-08T18:31:52.059Z",
       "publishedCount": 0
     },
     {
@@ -1173,7 +1107,7 @@
       "name": "국민대학교 KPSC 대회",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:20.680Z",
+      "lastCheckedAt": "2026-12-08T18:31:52.059Z",
       "publishedCount": 0
     },
     {
@@ -1181,7 +1115,7 @@
       "name": "POSTECH POSCAT 대회",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:20.680Z",
+      "lastCheckedAt": "2026-12-08T18:31:52.059Z",
       "publishedCount": 0
     },
     {
@@ -1189,7 +1123,7 @@
       "name": "숭실대학교 SCCC 대회",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-08T02:03:20.680Z",
+      "lastCheckedAt": "2026-12-08T18:31:52.059Z",
       "publishedCount": 0
     }
   ]
