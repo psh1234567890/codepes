@@ -2,11 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://codepes.kro.kr/</loc>
-    <lastmod>2026-12-15T13:58:10.269Z</lastmod>
-  </url>
-  <url>
-    <loc>https://codepes.kro.kr/contests/codeforces-2297</loc>
-    <lastmod>2026-12-13T21:41:59.119Z</lastmod>
+    <lastmod>2026-12-16T08:36:22.577Z</lastmod>
   </url>
   <url>
     <loc>https://codepes.kro.kr/contests/codechef-start269</loc>
@@ -29,12 +25,24 @@
     <lastmod>2026-11-19T20:40:03.152Z</lastmod>
   </url>
   <url>
-    <loc>https://codepes.kro.kr/contests/codeforces-2298</loc>
-    <lastmod>2026-12-13T21:41:59.119Z</lastmod>
+    <loc>https://codepes.kro.kr/contests/codeforces-2302</loc>
+    <lastmod>2026-12-16T08:36:22.577Z</lastmod>
+  </url>
+  <url>
+    <loc>https://codepes.kro.kr/contests/codeforces-2303</loc>
+    <lastmod>2026-12-16T08:36:22.577Z</lastmod>
+  </url>
+  <url>
+    <loc>https://codepes.kro.kr/contests/codeforces-2304</loc>
+    <lastmod>2026-12-16T08:36:22.577Z</lastmod>
   </url>
   <url>
     <loc>https://codepes.kro.kr/contests/codechef-start270</loc>
     <lastmod>2026-11-27T08:37:46.014Z</lastmod>
+  </url>
+  <url>
+    <loc>https://codepes.kro.kr/contests/codeforces-2305</loc>
+    <lastmod>2026-12-16T08:36:22.577Z</lastmod>
   </url>
   <url>
     <loc>https://codepes.kro.kr/contests/ctftime-3429</loc>
@@ -47,6 +55,10 @@
   <url>
     <loc>https://codepes.kro.kr/contests/atcoder-abc490</loc>
     <lastmod>2026-12-03T07:27:11.588Z</lastmod>
+  </url>
+  <url>
+    <loc>https://codepes.kro.kr/contests/codeforces-2300</loc>
+    <lastmod>2026-12-16T08:36:22.577Z</lastmod>
   </url>
   <url>
     <loc>https://codepes.kro.kr/contests/atcoder-agc081</loc>
@@ -63,6 +75,10 @@
   <url>
     <loc>https://codepes.kro.kr/contests/ctftime-3511</loc>
     <lastmod>2026-12-04T07:57:37.259Z</lastmod>
+  </url>
+  <url>
+    <loc>https://codepes.kro.kr/contests/codeforces-2301</loc>
+    <lastmod>2026-12-16T08:36:22.577Z</lastmod>
   </url>
   <url>
     <loc>https://codepes.kro.kr/contests/codechef-start271</loc>
