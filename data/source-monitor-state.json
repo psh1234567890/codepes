@@ -18,7 +18,7 @@
       "Copyright © 2018-2026 SAMSUNG All Rights Reserved."
     ],
     "lastChangedAt": "2026-11-10T07:21:40.753Z",
-    "lastCheckedAt": "2026-12-19T17:09:18.410Z"
+    "lastCheckedAt": "2026-12-19T21:21:34.191Z"
   },
   "icpc-korea": {
     "name": "ICPC Korea",
@@ -50,7 +50,7 @@
       "ICPC Diamond World Finals and ICPC Multi-Regional Contest Sponsor"
     ],
     "lastChangedAt": "2026-11-24T09:56:41.889Z",
-    "lastCheckedAt": "2026-12-19T17:09:18.410Z"
+    "lastCheckedAt": "2026-12-19T21:21:34.191Z"
   },
   "ewha-girls-programming": {
     "name": "이화여자대학교 전국 여고생 프로그래밍 경진대회",
@@ -65,7 +65,7 @@
       "Copyright ⓒ 2015 Ewha Womans University. All Rights Reserved."
     ],
     "lastChangedAt": "2026-09-27T21:22:34.296Z",
-    "lastCheckedAt": "2026-12-19T17:09:18.410Z",
+    "lastCheckedAt": "2026-12-19T21:21:34.191Z",
     "lastErrorAt": "2026-10-24T04:39:43.958Z"
   },
   "honam-youth-programming": {
@@ -96,12 +96,12 @@
     ],
     "lastChangedAt": "2026-09-06T05:39:00.619Z",
     "lastCheckedAt": "2026-09-06T05:39:00.619Z",
-    "lastErrorAt": "2026-12-19T17:09:18.410Z"
+    "lastErrorAt": "2026-12-19T21:21:34.191Z"
   },
   "baekjoon-official-contests": {
     "name": "Baekjoon 공식 대회 목록",
     "endpoint": "https://www.acmicpc.net/contest/official/list",
-    "fingerprint": "752e601d1e3d4c961045e06d9ee1bb8fa18fb4d9ac2ace7bab8ba9a19aace685",
+    "fingerprint": "e004318c88547f977b0067d4a143e68461f9c89d4b76893cf162412e738871f8",
     "markers": [
       "대회",
       "한국정보올림피아드시․도지역본선",
@@ -144,8 +144,8 @@
       "2026년 3월 17일 21:00",
       "제4회 디미고 프로그래밍 챌린지 Open Contest"
     ],
-    "lastChangedAt": "2026-12-19T17:09:18.410Z",
-    "lastCheckedAt": "2026-12-19T17:09:18.410Z"
+    "lastChangedAt": "2026-12-19T21:21:34.191Z",
+    "lastCheckedAt": "2026-12-19T21:21:34.191Z"
   },
   "acpc": {
     "name": "AWS × Codetree Programming Contest",
@@ -194,7 +194,7 @@
       "문의하기 © 2026 ACPC · AWS × Codetree Programming Contest"
     ],
     "lastChangedAt": "2026-08-07T07:42:45.278Z",
-    "lastCheckedAt": "2026-12-19T17:09:18.410Z"
+    "lastCheckedAt": "2026-12-19T21:21:34.191Z"
   },
   "kaist-run": {
     "name": "KAIST RUN 알고리즘 대회",
@@ -218,7 +218,7 @@
       "2026-10-07 2026 KAIST 16th ICPC Mock Competition이 열립니다 2026-09-09 2026 ICPC Seoul Regional 신청이 진행 중입니다!!! 2026-08-20 2026 가을학기 RUN 동아리 신입 부원 모집"
     ],
     "lastChangedAt": "2026-11-01T06:10:04.517Z",
-    "lastCheckedAt": "2026-12-19T17:09:18.410Z"
+    "lastCheckedAt": "2026-12-19T21:21:34.191Z"
   },
   "icpc-sinchon": {
     "name": "ICPC Sinchon Camp Contest",
@@ -243,7 +243,7 @@
       "중급 Camp Contest 문제 목록"
     ],
     "lastChangedAt": "2026-08-23T07:02:18.491Z",
-    "lastCheckedAt": "2026-12-19T17:09:18.410Z",
+    "lastCheckedAt": "2026-12-19T21:21:34.191Z",
     "lastErrorAt": "2026-10-14T04:56:22.327Z"
   },
   "kpsc": {
@@ -282,7 +282,7 @@
       "&copy; 2026 KPSC. Powered by Jekyll & Minimal Mistakes ."
     ],
     "lastChangedAt": "2026-12-03T07:27:09.658Z",
-    "lastCheckedAt": "2026-12-19T17:09:18.410Z"
+    "lastCheckedAt": "2026-12-19T21:21:34.191Z"
   },
   "postech-poscat": {
     "name": "POSTECH POSCAT 대회",
@@ -290,7 +290,7 @@
     "fingerprint": "3446566fca03582f3b0bd26ed984dffafa2997ea3d5e3263333401fd9885bfe3",
     "markers": [],
     "lastChangedAt": "2026-12-13T21:41:48.574Z",
-    "lastCheckedAt": "2026-12-19T17:09:18.410Z"
+    "lastCheckedAt": "2026-12-19T21:21:34.191Z"
   },
   "soongsil-sccc": {
     "name": "숭실대학교 SCCC 대회",
@@ -324,7 +324,7 @@
       "© 2026 Soongsil Computing Contest Club official.sccc@gmail.com"
     ],
     "lastChangedAt": "2026-09-14T04:59:36.197Z",
-    "lastCheckedAt": "2026-12-19T17:09:18.410Z",
+    "lastCheckedAt": "2026-12-19T21:21:34.191Z",
     "lastErrorAt": "2026-10-14T04:56:22.327Z"
   },
   "daker": {
@@ -333,7 +333,7 @@
     "fingerprint": "fee77bf572a2e1bf837d61196863bc3979d6099850f40fb6928e24f2182d79cb",
     "markers": [],
     "lastChangedAt": "2026-07-28T06:53:33.295Z",
-    "lastCheckedAt": "2026-12-19T17:09:18.410Z",
+    "lastCheckedAt": "2026-12-19T21:21:34.191Z",
     "lastErrorAt": "2026-10-14T04:56:22.327Z"
   }
 }
