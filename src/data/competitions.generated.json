@@ -1,42 +1,9 @@
 {
-  "updatedAt": "2026-12-24T13:56:30.191Z",
+  "updatedAt": "2026-12-24T22:58:03.623Z",
   "contests": [
     {
-      "id": "codeforces-2305",
-      "title": "Codeforces Round 1143 (Div. 3)",
-      "summary": "ICPC 형식의 온라인 알고리즘 대회로, 별도 사전 신청 없이 시작 시각부터 참가할 수 있습니다.",
-      "type": "ps",
-      "organizer": "Codeforces",
-      "eligibilities": [
-        "anyone"
-      ],
-      "eligibilityNote": "Codeforces 계정이 있는 누구나",
-      "mode": "online",
-      "applicationDeadline": "2026-12-24T14:35:00.000Z",
-      "deadlineKind": "start",
-      "eventStart": "2026-12-24T14:35:00.000Z",
-      "eventEnd": "2026-12-24T17:05:00.000Z",
-      "location": "온라인",
-      "teamSize": "개인",
-      "languages": [
-        "C++",
-        "Java",
-        "Python",
-        "Kotlin"
-      ],
-      "tags": [
-        "PS",
-        "알고리즘",
-        "ICPC"
-      ],
-      "url": "https://codeforces.com/contest/2305",
-      "sourceName": "Codeforces 공식 API",
-      "sourceType": "official-api",
-      "lastVerifiedAt": "2026-12-16T21:06:14.253Z"
-    },
-    {
       "id": "ctftime-3429",
-      "title": "idktheCTF 2026",
+      "title": "idktheCTF 2026 [$40,000 in prizes!]",
       "summary": "idktheflag에서 진행하는 Jeopardy 형식의 보안 CTF입니다. 참가 전에 CTFtime의 제한 조건과 주최 측 규정을 확인하세요.",
       "type": "security",
       "organizer": "idktheflag",
@@ -60,7 +27,7 @@
       "url": "https://ctftime.org/event/3429/",
       "sourceName": "CTFtime 공식 API",
       "sourceType": "official-api",
-      "lastVerifiedAt": "2026-11-17T20:57:37.260Z"
+      "lastVerifiedAt": "2026-12-24T22:58:03.623Z"
     },
     {
       "id": "ctftime-3548",
@@ -1067,7 +1034,7 @@
       "name": "DACON",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:30.191Z",
+      "lastCheckedAt": "2026-12-24T22:58:03.623Z",
       "publishedCount": 0
     },
     {
@@ -1075,15 +1042,15 @@
       "name": "Codeforces",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:30.191Z",
-      "publishedCount": 5
+      "lastCheckedAt": "2026-12-24T22:58:03.623Z",
+      "publishedCount": 4
     },
     {
       "id": "atcoder",
       "name": "AtCoder",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:30.191Z",
+      "lastCheckedAt": "2026-12-24T22:58:03.623Z",
       "publishedCount": 10
     },
     {
@@ -1091,7 +1058,7 @@
       "name": "CodeChef",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:30.191Z",
+      "lastCheckedAt": "2026-12-24T22:58:03.623Z",
       "publishedCount": 2
     },
     {
@@ -1099,7 +1066,7 @@
       "name": "Devpost",
       "kind": "automatic",
       "state": "error",
-      "lastCheckedAt": "2026-12-24T13:56:30.191Z",
+      "lastCheckedAt": "2026-12-24T22:58:03.623Z",
       "publishedCount": 0
     },
     {
@@ -1107,7 +1074,7 @@
       "name": "CTFtime",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:30.191Z",
+      "lastCheckedAt": "2026-12-24T22:58:03.623Z",
       "publishedCount": 20
     },
     {
@@ -1115,7 +1082,7 @@
       "name": "한국정보올림피아드",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:30.191Z",
+      "lastCheckedAt": "2026-12-24T22:58:03.623Z",
       "publishedCount": 0
     },
     {
@@ -1123,7 +1090,7 @@
       "name": "한국정보기술진흥원 청소년 IT경시대회",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:30.191Z",
+      "lastCheckedAt": "2026-12-24T22:58:03.623Z",
       "publishedCount": 0
     },
     {
@@ -1131,7 +1098,7 @@
       "name": "국민대학교 알고리즘대회",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:30.191Z",
+      "lastCheckedAt": "2026-12-24T22:58:03.623Z",
       "publishedCount": 0
     },
     {
@@ -1139,7 +1106,7 @@
       "name": "UCPC",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:30.191Z",
+      "lastCheckedAt": "2026-12-24T22:58:03.623Z",
       "publishedCount": 0
     },
     {
@@ -1147,7 +1114,7 @@
       "name": "itch.io",
       "kind": "automatic",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:30.191Z",
+      "lastCheckedAt": "2026-12-24T22:58:03.623Z",
       "publishedCount": 0
     },
     {
@@ -1163,7 +1130,7 @@
       "name": "Samsung Collegiate Programming Challenge",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:28.056Z",
+      "lastCheckedAt": "2026-12-24T22:58:01.963Z",
       "publishedCount": 0
     },
     {
@@ -1171,7 +1138,7 @@
       "name": "ICPC Korea",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:28.056Z",
+      "lastCheckedAt": "2026-12-24T22:58:01.963Z",
       "publishedCount": 0
     },
     {
@@ -1179,7 +1146,7 @@
       "name": "이화여자대학교 전국 여고생 프로그래밍 경진대회",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:28.056Z",
+      "lastCheckedAt": "2026-12-24T22:58:01.963Z",
       "publishedCount": 0
     },
     {
@@ -1195,7 +1162,7 @@
       "name": "Baekjoon 공식 대회 목록",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:28.056Z",
+      "lastCheckedAt": "2026-12-24T22:58:01.963Z",
       "publishedCount": 0
     },
     {
@@ -1203,7 +1170,7 @@
       "name": "AWS × Codetree Programming Contest",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:28.056Z",
+      "lastCheckedAt": "2026-12-24T22:58:01.963Z",
       "publishedCount": 0
     },
     {
@@ -1211,7 +1178,7 @@
       "name": "KAIST RUN 알고리즘 대회",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:28.056Z",
+      "lastCheckedAt": "2026-12-24T22:58:01.963Z",
       "publishedCount": 0
     },
     {
@@ -1219,7 +1186,7 @@
       "name": "ICPC Sinchon Camp Contest",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:28.056Z",
+      "lastCheckedAt": "2026-12-24T22:58:01.963Z",
       "publishedCount": 0
     },
     {
@@ -1227,7 +1194,7 @@
       "name": "국민대학교 KPSC 대회",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:28.056Z",
+      "lastCheckedAt": "2026-12-24T22:58:01.963Z",
       "publishedCount": 0
     },
     {
@@ -1235,7 +1202,7 @@
       "name": "POSTECH POSCAT 대회",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:28.056Z",
+      "lastCheckedAt": "2026-12-24T22:58:01.963Z",
       "publishedCount": 0
     },
     {
@@ -1243,7 +1210,7 @@
       "name": "숭실대학교 SCCC 대회",
       "kind": "monitor",
       "state": "ok",
-      "lastCheckedAt": "2026-12-24T13:56:28.056Z",
+      "lastCheckedAt": "2026-12-24T22:58:01.963Z",
       "publishedCount": 0
     }
   ]
