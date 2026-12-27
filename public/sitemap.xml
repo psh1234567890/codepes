@@ -2,11 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://codepes.kro.kr/</loc>
-    <lastmod>2026-12-27T05:49:41.461Z</lastmod>
-  </url>
-  <url>
-    <loc>https://codepes.kro.kr/contests/atcoder-agc081</loc>
-    <lastmod>2026-11-11T19:38:01.672Z</lastmod>
+    <lastmod>2026-12-27T13:22:24.308Z</lastmod>
   </url>
   <url>
     <loc>https://codepes.kro.kr/contests/ctftime-3516</loc>
@@ -51,6 +47,10 @@
   <url>
     <loc>https://codepes.kro.kr/contests/ctftime-3508</loc>
     <lastmod>2026-11-15T06:36:59.697Z</lastmod>
+  </url>
+  <url>
+    <loc>https://codepes.kro.kr/contests/atcoder-ahc077</loc>
+    <lastmod>2026-12-27T13:22:24.308Z</lastmod>
   </url>
   <url>
     <loc>https://codepes.kro.kr/contests/ctftime-3549</loc>
