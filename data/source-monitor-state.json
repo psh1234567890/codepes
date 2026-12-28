@@ -18,7 +18,7 @@
       "Copyright © 2018-2026 SAMSUNG All Rights Reserved."
     ],
     "lastChangedAt": "2026-12-23T06:04:38.782Z",
-    "lastCheckedAt": "2026-12-28T06:41:12.742Z"
+    "lastCheckedAt": "2026-12-28T22:30:59.689Z"
   },
   "icpc-korea": {
     "name": "ICPC Korea",
@@ -50,7 +50,7 @@
       "ICPC Diamond World Finals and ICPC Multi-Regional Contest Sponsor"
     ],
     "lastChangedAt": "2026-11-24T09:56:41.889Z",
-    "lastCheckedAt": "2026-12-28T06:41:12.742Z"
+    "lastCheckedAt": "2026-12-28T22:30:59.689Z"
   },
   "ewha-girls-programming": {
     "name": "이화여자대학교 전국 여고생 프로그래밍 경진대회",
@@ -65,7 +65,7 @@
       "Copyright ⓒ 2015 Ewha Womans University. All Rights Reserved."
     ],
     "lastChangedAt": "2026-09-27T21:22:34.296Z",
-    "lastCheckedAt": "2026-12-28T06:41:12.742Z",
+    "lastCheckedAt": "2026-12-28T22:30:59.689Z",
     "lastErrorAt": "2026-12-27T05:49:30.896Z"
   },
   "honam-youth-programming": {
@@ -96,12 +96,12 @@
     ],
     "lastChangedAt": "2026-09-06T05:39:00.619Z",
     "lastCheckedAt": "2026-09-06T05:39:00.619Z",
-    "lastErrorAt": "2026-12-28T06:41:12.742Z"
+    "lastErrorAt": "2026-12-28T22:30:59.689Z"
   },
   "baekjoon-official-contests": {
     "name": "Baekjoon 공식 대회 목록",
     "endpoint": "https://www.acmicpc.net/contest/official/list",
-    "fingerprint": "feb2e50c81c0ea1ae43b8270943c117d2c2b154cf842481433af13331e7ee4bc",
+    "fingerprint": "90f2da7e5fb6c337e5619ae0fb0be306a1f9b3c73058ee0deaa88f7fccd5c164",
     "markers": [
       "대회",
       "한국정보올림피아드시․도지역본선",
@@ -144,8 +144,8 @@
       "제4회 디미고 프로그래밍 챌린지 Open Contest",
       "2026년 3월 14일 18:00"
     ],
-    "lastChangedAt": "2026-12-28T06:41:12.742Z",
-    "lastCheckedAt": "2026-12-28T06:41:12.742Z"
+    "lastChangedAt": "2026-12-28T22:30:59.689Z",
+    "lastCheckedAt": "2026-12-28T22:30:59.689Z"
   },
   "acpc": {
     "name": "AWS × Codetree Programming Contest",
@@ -194,7 +194,7 @@
       "문의하기 © 2026 ACPC · AWS × Codetree Programming Contest"
     ],
     "lastChangedAt": "2026-12-20T12:22:12.132Z",
-    "lastCheckedAt": "2026-12-28T06:41:12.742Z"
+    "lastCheckedAt": "2026-12-28T22:30:59.689Z"
   },
   "kaist-run": {
     "name": "KAIST RUN 알고리즘 대회",
@@ -218,7 +218,7 @@
       "2026-10-07 2026 KAIST 16th ICPC Mock Competition이 열립니다 2026-09-09 2026 ICPC Seoul Regional 신청이 진행 중입니다!!! 2026-08-20 2026 가을학기 RUN 동아리 신입 부원 모집"
     ],
     "lastChangedAt": "2026-11-01T06:10:04.517Z",
-    "lastCheckedAt": "2026-12-28T06:41:12.742Z"
+    "lastCheckedAt": "2026-12-28T22:30:59.689Z"
   },
   "icpc-sinchon": {
     "name": "ICPC Sinchon Camp Contest",
@@ -243,7 +243,7 @@
       "중급 Camp Contest 문제 목록"
     ],
     "lastChangedAt": "2026-08-23T07:02:18.491Z",
-    "lastCheckedAt": "2026-12-28T06:41:12.742Z",
+    "lastCheckedAt": "2026-12-28T22:30:59.689Z",
     "lastErrorAt": "2026-10-14T04:56:22.327Z"
   },
   "kpsc": {
@@ -282,12 +282,12 @@
       "&copy; 2026 KPSC. Powered by Jekyll & Minimal Mistakes ."
     ],
     "lastChangedAt": "2026-12-03T07:27:09.658Z",
-    "lastCheckedAt": "2026-12-28T06:41:12.742Z"
+    "lastCheckedAt": "2026-12-28T22:30:59.689Z"
   },
   "postech-poscat": {
     "name": "POSTECH POSCAT 대회",
     "endpoint": "https://poscat.team/",
-    "fingerprint": "8c82a6f15f98d3ad949d175ce94320a0e314ff001ff30e4b25e1d9f8b573d3e6",
+    "fingerprint": "5dc3101085921b2fdf9609d7b189e3ffb622199127568c6277666e37a92337f7",
     "markers": [
       "Advent Calendar 2026 ↗ 하루에 하나씩 푸는 알고리즘과 AI 문제",
       "POSCAT은 포스텍 학생들이 모여 알고리즘 문제를 풀고 인공지능을 공부하는 동아리입니다. 세미나에서 함께 공부하고, 대회에 나가고, 팀을 꾸려 프로젝트를 합니다.",
@@ -296,10 +296,10 @@
       "POSCAT Tools 공개 안내 2026.12.17",
       "Advent Calendar 2026 시작 안내 2026.12.04",
       "POSCAT 2026.12.20",
-      "Copyright © 2026 POSCAT. All rights reserved. v2026.12.27-0b80d87"
+      "Copyright © 2026 POSCAT. All rights reserved. v2026.12.28-6b285bf"
     ],
-    "lastChangedAt": "2026-12-27T22:18:56.231Z",
-    "lastCheckedAt": "2026-12-28T06:41:12.742Z"
+    "lastChangedAt": "2026-12-28T22:30:59.689Z",
+    "lastCheckedAt": "2026-12-28T22:30:59.689Z"
   },
   "soongsil-sccc": {
     "name": "숭실대학교 SCCC 대회",
@@ -334,7 +334,7 @@
       "© 2026 Soongsil Computing Contest Club official.sccc@gmail.com"
     ],
     "lastChangedAt": "2026-12-24T22:58:01.963Z",
-    "lastCheckedAt": "2026-12-28T06:41:12.742Z"
+    "lastCheckedAt": "2026-12-28T22:30:59.689Z"
   },
   "daker": {
     "name": "DAKER",
@@ -342,7 +342,7 @@
     "fingerprint": "fee77bf572a2e1bf837d61196863bc3979d6099850f40fb6928e24f2182d79cb",
     "markers": [],
     "lastChangedAt": "2026-07-28T06:53:33.295Z",
-    "lastCheckedAt": "2026-12-28T06:41:12.742Z",
+    "lastCheckedAt": "2026-12-28T22:30:59.689Z",
     "lastErrorAt": "2026-10-14T04:56:22.327Z"
   }
 }
